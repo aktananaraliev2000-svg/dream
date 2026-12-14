@@ -1,0 +1,35 @@
+@media(min-width:781px){
+  .sidebar{position:sticky;top:0;left:auto;width:100%;height:72px;min-height:72px;flex-direction:row;align-items:center;gap:20px;padding:0 4.4%;border-right:0;border-bottom:1px solid #eee8e4;box-shadow:0 3px 14px #71605d08}
+  .brand{flex:none;margin:0 8px 0 0}
+  .brand-icon{width:36px;height:36px}
+  .side-greeting,.side-label,.sidebar-quote{display:none}
+  .side-nav{display:flex;flex:1;justify-content:center;gap:3px;overflow-x:auto;scrollbar-width:none}
+  .side-nav::-webkit-scrollbar{display:none}
+  .side-nav button{flex:none;min-height:38px;padding:0 11px;gap:7px;white-space:nowrap;font-size:12px}
+  .side-nav button svg{width:16px;height:16px}
+  .profile-shortcut{flex:none;width:auto;gap:8px;margin:0;padding:0 0 0 15px;border:0;border-left:1px solid #eee8e4}
+  .profile-shortcut .user-avatar{width:32px;height:32px}
+  .main-area{margin-left:0}
+  .topbar{height:54px;padding:0 max(5.1%,calc((100% - 1280px)/2));background:#fbfaf8;border-bottom:1px solid #f1ece8}
+  .content{padding-top:30px;padding-bottom:58px}
+  .hero-card{height:320px;grid-template-columns:54% 46%;border-radius:20px}
+  .hero-copy{padding-left:45px}
+  .hero-copy h1{font-size:43px}
+  .hero-copy>p{font-size:15px;line-height:1.8}
+  .hero-illustration{transform:scale(1.06)}
+  .welcome-row{padding-top:30px;padding-bottom:19px}
+  .overview-grid{gap:15px}
+  .overview-card{min-height:106px;padding:17px;gap:13px;border-radius:14px}
+  .overview-icon{width:43px;height:43px;border-radius:13px}
+  .dashboard-grid{gap:17px;margin-top:19px}
+  .home-goals,.today-tasks{padding:21px 22px 16px}
+  .right-stack{gap:15px}
+}
+@media(min-width:781px) and (max-width:1080px){
+  .sidebar{gap:10px;padding:0 2%}
+  .side-nav{justify-content:flex-start}
+  .side-nav button{padding:0 8px;font-size:11px}
+  .side-nav button svg{display:none}
+  .profile-shortcut{padding-left:9px}
+  .profile-shortcut small{display:none}
+}

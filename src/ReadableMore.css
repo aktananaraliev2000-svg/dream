@@ -1,0 +1,100 @@
+@media(max-width:780px){
+  .crumb b{font-size:14px}
+  .side-nav button{font-size:15px}
+  .side-greeting p{font-size:15px}
+  .hero-eyebrow{font-size:9px;letter-spacing:.09em}
+  .hero-copy h1{font-size:34px;line-height:1.12}
+  .hero-copy>p{font-size:14px;line-height:1.75}
+  .hero-copy .primary-button{font-size:13px;min-height:43px;padding-inline:15px}
+  .hero-underline{font-size:10px;line-height:1.55}
+  .welcome-row h2{font-size:23px}
+  .welcome-row p{font-size:14px;line-height:1.65}
+  .date-pill{font-size:11px;min-height:40px;padding-inline:10px}
+  .overview-card{min-height:88px;padding:12px;gap:9px}
+  .overview-icon{width:35px;height:35px}
+  .overview-copy small{font-size:12px;white-space:normal;line-height:1.25}
+  .overview-copy b{font-size:20px}
+  .overview-copy i{font-size:10px;white-space:normal;line-height:1.3}
+  .section-heading h3{font-size:20px}
+  .section-heading .eyebrow,.quote-card>.eyebrow{font-size:10px;letter-spacing:.1em}
+  .category-search{height:43px}
+  .category-search input,.search-box input{font-size:14px}
+  .category-card{min-height:73px;padding:9px;gap:9px}
+  .category-icon{width:34px;height:34px}
+  .category-card-copy{gap:5px}
+  .category-card-copy b{font-size:12px;line-height:1.35;white-space:normal}
+  .category-card-copy small{font-size:10px;line-height:1.35;white-space:normal}
+  .daily-card-content h3{font-size:15px}
+  .daily-card-content>p{font-size:11px}
+  .daily-start{font-size:10px;min-height:35px;padding-inline:10px}
+  .mini-leaderboard .panel-heading h2{font-size:14px}
+  .mini-player>b{font-size:11px}
+  .mini-points{font-size:9px}
+  .leaderboard-link{font-size:10px}
+  .bottom-promo h3{font-size:13px;line-height:1.4}
+  .bottom-promo p{font-size:10px;line-height:1.5}
+  .page-header h1{font-size:30px}
+  .page-header p{font-size:14px;line-height:1.65}
+  .page-header>.primary-button{font-size:11px;min-height:42px;padding-inline:13px}
+  .filter-tabs button{font-size:12px;min-height:39px}
+  .goal-title-row h3{font-size:18px}
+  .goal-row-top b{font-size:14px}
+  .goal-row-content>small{font-size:11px}
+  .goal-card-bottom>span{font-size:12px;line-height:1.4}
+  .goal-card-bottom>div{flex-wrap:wrap}
+  .small-action{font-size:11px;min-height:34px;padding-inline:9px}
+  .empty-block p{font-size:14px;line-height:1.65}
+  .empty-block button{font-size:12px}
+  .task-line{min-height:43px}
+  .task-line>b{font-size:13px;white-space:normal;line-height:1.4}
+  .task-time{font-size:11px}
+  .quote-card>p{font-size:16px;line-height:1.55}
+  .quote-card>small{font-size:11px}
+  .planner-summary-copy h3{font-size:18px}
+  .planner-summary-copy p,.gentle-note p,.dev-detail-intro{font-size:13px;line-height:1.7}
+  .planner-stats b{font-size:17px}
+  .planner-stats small{font-size:9px}
+  .vision-toolbar{font-size:12px}
+  .filter-pill{font-size:11px;min-height:38px}
+  .vision-empty>.eyebrow{font-size:9px}
+  .vision-empty h3{font-size:21px}
+  .vision-empty>p{font-size:14px;line-height:1.7}
+  .vision-card-copy h3{font-size:18px}
+  .vision-card-copy p{font-size:12px;line-height:1.55}
+  .dev-copy b{font-size:14px}
+  .dev-copy small{font-size:11px;line-height:1.5}
+  .dev-count{font-size:10px}
+  .habit-item{min-height:56px}
+  .habit-item>b{font-size:13px;line-height:1.4}
+  .habit-item>i{font-size:10px}
+  .achievement-summary h3{font-size:18px}
+  .achievement-summary p{font-size:11px;line-height:1.5}
+  .achievement-total b{font-size:21px}
+  .badge-card b{font-size:12px}
+  .badge-card small{font-size:10px;line-height:1.4}
+  .badge-progress{font-size:9px}
+  .week-legend{font-size:9px}
+  .chart-day small,.chart-day>b{font-size:9px}
+  .quote-section-title h3,.all-quotes-heading h3{font-size:19px}
+  .quote-section-title>span{font-size:10px}
+  .quote-tile-category{font-size:9px}
+  .quote-tile>p{font-size:14px;line-height:1.6}
+  .quote-tile>small{font-size:10px}
+  .daily-quote-feature>.eyebrow{font-size:10px}
+  .daily-quote-feature>p{font-size:23px;line-height:1.45}
+  .daily-quote-feature>div>button{font-size:10px}
+  .modal-card h2{font-size:25px}
+  .modal-card>p,.modal-form label{font-size:13px}
+  .modal-form input:not([type=range]):not([type=file]),.modal-form textarea,.modal-form select{font-size:15px;min-height:45px}
+}
+@media(max-width:420px){
+  .hero-copy h1{font-size:30px}
+  .welcome-row h2{font-size:20px}
+  .overview-copy small{font-size:11px}
+  .overview-copy i{font-size:9px}
+  .category-card-copy b{font-size:11px}
+  .category-card-copy small{font-size:9px}
+  .page-header h1{font-size:27px}
+  .daily-quote-feature>p{font-size:21px}
+  .quote-tile>p{font-size:13px}
+}
